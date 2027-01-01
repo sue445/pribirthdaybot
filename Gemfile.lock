@@ -295,8 +295,5 @@ CHECKSUMS
   uri (1.1.4) sha256=06e7fcaad4d0798128e6e083cd41f73fcfcc2e287b69bbcdabd8a61b01dc5099
   webmock (6.0.0) sha256=ddf2efcd5d643d3a99917a1ba22f808a49eb9fdf82599ddaedd5ad4940607e72
 
-RUBY VERSION
-  ruby 4.0.0
-
 BUNDLED WITH
   4.1.4
