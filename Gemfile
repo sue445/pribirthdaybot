@@ -2,8 +2,6 @@
 
 source "https://rubygems.org"
 
-ruby "~> 4.0.0"
-
 git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
 
 gem "functions_framework", ">= 1.7.0"
